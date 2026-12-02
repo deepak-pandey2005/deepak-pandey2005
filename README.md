@@ -29,18 +29,32 @@ Collab  : Open to open-source systems, kernel, and low-level tooling projects
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=deepak-pandey2005&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9&count_private=true" alt="GitHub Stats" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepak-pandey2005&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" height="160" />
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=deepak-pandey2005&theme=tokyo-night&bg_color=0D1117&color=58A6FF&line=79C0FF&point=C9D1D9&area=true&hide_border=true" alt="GitHub Activity Graph" width="95%" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=deepak-pandey2005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9" alt="GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepak-pandey2005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" height="165" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=deepak-pandey2005&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=FF7B72&currStreakLabel=79C0FF" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=deepak-pandey2005&theme=tokyo-night&bg_color=0D1117&color=58A6FF&line=79C0FF&point=C9D1D9&area=true&hide_border=true" alt="GitHub Activity Graph" width="95%" />
+
 </div>
 
 ---
 
 <p align="center">
-  <a href="mailto:deepak.os.system@gmail.com">Email</a> ·
-  <a href="https://github.com/deepak-pandey2005">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/deepak-pandey-2b3348369/">LinkedIn</a>
+  <a href="mailto:deepak.os.system@gmail.com">
+    <img src="https://img.shields.io/badge/Email-deepak.os.system@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/deepak-pandey2005">
+    <img src="https://img.shields.io/badge/GitHub-deepak--pandey2005-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/deepak-pandey-2b3348369/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </p>
 
 <div align="center">
