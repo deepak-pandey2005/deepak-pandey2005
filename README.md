@@ -24,7 +24,7 @@ Collab  : Open to open-source systems, kernel, and low-level tooling projects
 | **Languages** | `C (C99/C11)` · `Rust` · `x86_64 ASM (NASM/GAS)` · `Go` · `Bash` · `Python` |
 | **Kernel & OS** | `Paging` · `APIC/IDT` · `MMIO/DMA` · `eBPF` · `Char/Platform Drivers` |
 | **Net & Storage** | `AF_PACKET` · `Zero-Copy Rings` · `LSM-Trees` · `WAL` · `SSTables` |
-| **Debug & Build** | `QEMU` · `GDB` · `LLDB` · `Valgrind` · `Perf` · `Wireshark` · `Make` · `CMake` · `LLVM` |
+| **Debug & Build** | `QEMU` · `GDB` · `LLDB` · `Valgrind` · `Perf` · `Make` · `CMake` · `LLVM` |
 
 ### GitHub Activity
 
